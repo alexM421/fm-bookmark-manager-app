@@ -96,3 +96,11 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+body.dark-mode{
+    background-color: var(--neutral-900);
+}
+
+body.light-mode{
+    background-color: var(--neutral-100) ;
+}
