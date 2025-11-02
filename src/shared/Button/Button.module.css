@@ -1,0 +1,22 @@
+.button{
+    padding-block: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+
+    &:hover{
+        cursor: pointer;
+    }
+}
+
+.primary{
+    border: 2px solid transparent;
+    background:
+        /* inner layer (the fill) */
+        var(--btn-primary-bg-color) padding-box,
+        /* outer layer (the gradient border) */
+        var(--btn-primary-border-color) border-box;
+    /* border-image: var(--btn-primary-border-color); */
+    color: var(--btn-primary-color);
+}

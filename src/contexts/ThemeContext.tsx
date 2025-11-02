@@ -1,5 +1,4 @@
 import { createContext, useContext, useEffect, useState, type Dispatch, type SetStateAction } from "react";
-import { useFetcher } from "react-router-dom";
 
 type ThemeContextType = {
     setIsDark: Dispatch<SetStateAction<boolean>>,
@@ -38,8 +37,8 @@ const useThemeContext = () => {
 
     const context = useContext(ThemeContext)
 
-    if(context === undefined){
-        throw new Error("ThemeContext is undefined")
+    if(context === null){
+        throw new Error("ThemeContext is outside ThemeProvider.")
     }
 
     return context

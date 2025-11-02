@@ -10,6 +10,17 @@
     --neutral-300: #DDE9E7;
     --neutral-100: #E8F0EF;
     --neutral-0: white;
+
+    --body-bg-color: var(--neutral-100);
+    
+    --btn-primary-color: var(--neutral-0);
+    --btn-primary-bg-color: linear-gradient(var(--teal-700));
+    --btn-primary-border-color: linear-gradient(180deg, #014745e0, #014745FF);
+
+
+    --auth-card-bg-color: var(--neutral-0);
+    --auth-primary-color: var(--neutral-900);
+    --auth-secondary-color: var(--neutral-800);
 }
 
 .dark-mode{
@@ -21,6 +32,10 @@
     --neutral-300: #00706E;
     --neutral-100: #B1B9B9;
     --neutral-0: white;
+
+    --body-bg-color: var(--neutral-900);
+    
+    --auth-card-bg-color: var(--neutral-800);
 }
 
 :root{
@@ -95,12 +110,9 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: "Manrope";
 }
 
-body.dark-mode{
-    background-color: var(--neutral-900);
-}
-
-body.light-mode{
-    background-color: var(--neutral-100) ;
+body{
+    background-color: var(--body-bg-color);
 }
