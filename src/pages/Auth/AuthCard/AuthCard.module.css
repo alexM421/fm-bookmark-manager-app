@@ -52,6 +52,18 @@
             &>a{
                 text-decoration: none;
                 color: var(--auth-primary-color);
+                transition: color 0.3s ease, outline-color 0.3s ease;
+                outline: 2px solid transparent;
+                outline-offset: 2px;
+                border-radius: 4px;
+
+                &:hover{
+                    color: var(--auth-primary-hover-color)
+                }
+
+                &:focus{
+                    outline-color: var(--auth-primary-focus-color);
+                }
             }
         }
     }

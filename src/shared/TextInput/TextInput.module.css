@@ -1,0 +1,30 @@
+.text-input{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    &>p{
+        color: var(--auth-primary-color);
+    }
+
+    &>input{
+        background-color: transparent;
+        border-radius: 8px;
+        padding: 12px;
+        border: 1px solid var(--auth-form-border-color);
+        color: var(--auth-primary-color);
+        transition: background-color 0.3s ease, outline-color 0.3s ease;
+        outline: 2px solid transparent;
+        outline-offset: 2px;
+
+
+        &:hover{
+            cursor: pointer;
+            background-color: var(--auth-form-hover-bg-color);
+        }
+
+        &:focus{
+            outline-color: var(--auth-primary-focus-color);
+        }
+    }
+}

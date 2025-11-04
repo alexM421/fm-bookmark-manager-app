@@ -13,10 +13,21 @@
 .primary{
     border: 2px solid transparent;
     background:
-        /* inner layer (the fill) */
         var(--btn-primary-bg-color) padding-box,
-        /* outer layer (the gradient border) */
         var(--btn-primary-border-color) border-box;
-    /* border-image: var(--btn-primary-border-color); */
     color: var(--btn-primary-color);
+    transition: color 0.3s ease, outline-color 0.3s ease;
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+
+
+    &:hover{
+        background:
+            var(--btn-primary-hover-bg-color) padding-box,
+            var(--btn-primary-hover-border-color) border-box;
+    }
+
+    &:focus{
+        outline-color: var(--auth-primary-focus-color);
+    }
 }
